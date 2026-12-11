@@ -7,7 +7,7 @@ Tekan tombol sekali, plotter menggambar kotak 50 x 50 mm beserta
 diagonalnya, lalu pulang ke titik nol dan berhenti.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/3dKjtpKP240
 
 ## Komponen
 
